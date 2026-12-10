@@ -1,31 +1,135 @@
 <!doctype html>
-<html lang="ru" data-stub>
+<html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Демо соцсетей для цветочного салона · демо готовится</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Демо соцсетей для цветочного салона · Веб-Ателье</title>
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="120">
+<meta name="description" content="Демо-презентация: ролик, оформление профиля и контент-план для цветочного салона.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&display=swap">
 <style>
-:root{--bg:#F6F3EE;--ink:#1F1E1C;--muted:#6B655C;--acc:#8A6737}
-@media (prefers-color-scheme:dark){:root{--bg:#161615;--ink:#EDE7DC;--muted:#A9A195;--acc:#C9A66B}}
-*{box-sizing:border-box}html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;display:grid;place-items:center;padding:24px}
-main{max-width:560px;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center}
-.k{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-weight:600}
-h1{font:500 clamp(2rem,6vw,3rem)/1.1 "Cormorant Garamond",Georgia,serif;margin:0;text-wrap:balance}
-p{margin:0;color:var(--muted)}
-.bar{width:220px;height:3px;background:color-mix(in srgb,var(--acc) 20%,transparent);border-radius:3px;overflow:hidden}
-.bar i{display:block;height:100%;width:40%;background:var(--acc);animation:m 1.6s ease-in-out infinite}
-@keyframes m{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
-@media (prefers-reduced-motion:reduce){.bar i{animation:none;width:60%}}
+:root{
+  --bg:#171412; --surface:#211c19; --ink:#f2ece4; --muted:#a89c8f;
+  --accent:#d64048; --accent-ink:#fff; --line:#3a322c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 40px;text-align:center}
+.k{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font:600 clamp(1.9rem,5vw,3rem)/1.15 "Cormorant Garamond",Georgia,serif;margin:14px 0 10px;text-wrap:balance}
+.lead{color:var(--muted);max-width:620px;margin:0 auto;font-size:1.02rem}
+h2{font:600 clamp(1.4rem,3.5vw,2rem)/1.2 "Cormorant Garamond",Georgia,serif;margin:56px 0 6px;text-align:center}
+.sub{color:var(--muted);text-align:center;margin:0 0 26px;font-size:.95rem}
+/* видео */
+.player{position:relative;max-width:430px;margin:26px auto 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.player video{display:block;width:100%;height:auto}
+.tag{position:absolute;top:12px;left:12px;background:var(--accent);color:var(--accent-ink);font-size:.7rem;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:99px;text-transform:uppercase}
+/* мокап профиля */
+.profile{max-width:430px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.profile .cover{position:relative}
+.profile .cover img{display:block;width:100%;height:auto}
+.profile .cover .badge{position:absolute;left:14px;bottom:14px;background:rgba(23,20,18,.82);color:#fff;font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:99px;backdrop-filter:blur(4px)}
+.profile .who{display:flex;gap:12px;align-items:center;padding:14px 16px 10px}
+.avatar{width:54px;height:54px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-weight:700;font-size:1.3rem;color:#fff;flex:none}
+.who b{display:block;font-size:.98rem}
+.who span{color:var(--muted);font-size:.8rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:0 3px 3px}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+/* контент-план */
+.plan{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:8px}
+.plan table{width:100%;border-collapse:collapse;font-size:.9rem}
+.plan th{background:var(--surface);text-align:left;padding:12px 14px;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.plan td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+.plan td:first-child{white-space:nowrap;font-weight:600;color:var(--accent)}
+.plan tr:nth-child(even) td{background:rgba(33,28,25,.5)}
+/* пакет */
+.pkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card b{display:block;margin-bottom:6px;font-size:.95rem}
+.card span{color:var(--muted);font-size:.86rem}
+.price{margin-top:26px;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 20px}
+.price .num{font:600 2.6rem/1 "Cormorant Garamond",Georgia,serif;color:var(--accent)}
+.price p{color:var(--muted);margin:10px auto 0;max-width:520px;font-size:.9rem}
+/* подвал */
+footer{margin-top:64px;border-top:1px solid var(--line);padding:30px 0 44px;text-align:center;color:var(--muted);font-size:.85rem}
+footer .made{display:inline-flex;gap:8px;align-items:center;color:var(--ink);font-weight:600}
+footer .made img{width:22px;height:22px;border-radius:50%}
+.foot__demo{display:block;margin-top:10px;font-size:.78rem;opacity:.8}
 </style>
 </head>
-<body><main>
-<div class="k">Демо-версия по вашему ТЗ</div>
-<h1>Демо соцсетей для цветочного салона</h1>
-<div class="bar" aria-hidden="true"><i></i></div>
-<p>Сайт сейчас собирается по вашему техническому заданию.<br>Будет готов сегодня к <b>17:30</b> – по этой же ссылке.</p>
-<p style="font-size:.85rem">Страница обновится сама.</p>
-</main></body></html>
+<body>
+
+<header class="wrap">
+  <div class="k">Демо по вашему заданию</div>
+  <h1>Соцсети цветочного салона: ролик, профиль, контент-план</h1>
+  <p class="lead">Показываю в вашей нише: так будут выглядеть ежедневные продающие видео, оформление профиля и публикации. Цель — заказы на дорогие букеты в Москве и МО.</p>
+</header>
+
+<main class="wrap">
+
+  <h2>1. Продающий ролик для Reels и Stories</h2>
+  <p class="sub">Вертикальный формат 9:16, титры и CTA. Монтирую из ваших исходников — этот собран на стоке как образец.</p>
+  <div class="player">
+    <span class="tag">Демо-ролик</span>
+    <video src="reel.mp4" controls muted loop playsinline></video>
+  </div>
+
+  <h2>2. Оформление профиля</h2>
+  <p class="sub">Шапка, аватар и сетка публикаций: единый стиль, палитра под букеты.</p>
+  <div class="profile">
+    <div class="cover">
+      <img src="cover.webp" alt="Шапка профиля цветочного салона">
+      <span class="badge">Шапка профиля</span>
+    </div>
+    <div class="who">
+      <div class="avatar">🌸</div>
+      <div><b>Цветочный салон</b><span>Букеты ручной работы · Москва и МО</span></div>
+    </div>
+    <div class="grid">
+      <img src="tile1.webp" alt="Публикация 1"><img src="tile2.webp" alt="Публикация 2"><img src="tile3.webp" alt="Публикация 3">
+      <img src="tile4.webp" alt="Публикация 4"><img src="tile5.webp" alt="Публикация 5"><img src="tile6.webp" alt="Публикация 6">
+      <img src="tile7.webp" alt="Публикация 7"><img src="tile8.webp" alt="Публикация 8"><img src="tile9.webp" alt="Публикация 9">
+    </div>
+  </div>
+
+  <h2>3. Контент-план на неделю</h2>
+  <p class="sub">Пример сетки: каждый день — повод напомнить о себе и увести к заказу.</p>
+  <div class="plan">
+    <table>
+      <tr><th>День</th><th>Формат</th><th>Тема</th></tr>
+      <tr><td>Пн</td><td>Ролик 15–20 с</td><td>Букет недели: цена и состав, доставка сегодня</td></tr>
+      <tr><td>Вт</td><td>Сторис ×2</td><td>Сборка букета в кадре + «успейте заказать к вечеру»</td></tr>
+      <tr><td>Ср</td><td>Пост с фото</td><td>Кейс: свадьба/юбилей, сколько стоил и что вошло</td></tr>
+      <tr><td>Чт</td><td>Ролик 15–20 с</td><td>Доставка по МО за 60 минут — как это работает</td></tr>
+      <tr><td>Пт</td><td>Сторис ×2</td><td>Подарок на выходные: 3 варианта от 3 000 ₽</td></tr>
+      <tr><td>Сб</td><td>Пост-опрос</td><td>Какой букет собрать в понедельник: голосование</td></tr>
+      <tr><td>Вс</td><td>Ролик + сторис</td><td>Итоги недели: топ букетов, напоминание про доставку</td></tr>
+    </table>
+  </div>
+
+  <h2>4. Что входит в работу</h2>
+  <div class="pkg">
+    <div class="card"><b>Ежедневные сторис</b><span>1–2 в день: букет дня, доставка, «успейте к дате». Из ваших исходников.</span></div>
+    <div class="card"><b>Ролики для Reels</b><span>2–3 в неделю: монтаж, титры, музыка, CTA «заказать».</span></div>
+    <div class="card"><b>Оформление профиля</b><span>Шапка, аватар, сетка публикаций в едином стиле.</span></div>
+    <div class="card"><b>Тексты постов</b><span>Продающие подписи с гео и ценовыми крючками.</span></div>
+    <div class="card"><b>Контент-план</b><span>Сетка на месяц вперёд, правки по вашим датам и акциям.</span></div>
+    <div class="card"><b>Сценарии съёмок</b><span>Что и как снять вам — по пунктам, чтобы кадры ложились в монтаж.</span></div>
+  </div>
+
+  <div class="price">
+    <div class="num">21 000 ₽ / месяц</div>
+    <p>Оплата по итогу работы. Исходники (фото и видео) предоставляете вы, снимаете по моим сценариям. На объём от 3 месяцев — фиксирую цену.</p>
+  </div>
+
+</main>
+
+<footer>
+  <span class="made"><img src="web-atelie.png" alt=""> Создан в «Веб-Ателье»</span>
+  <span class="foot__demo">Демо-презентация соцсетей для цветочного салона. Название, цены и контент-план условные, фото — из стоковой библиотеки. Ролик и публикации будут собраны из ваших материалов.</span>
+</footer>
+
+</body>
+</html>
